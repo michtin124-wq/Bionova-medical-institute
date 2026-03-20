@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - BioNova</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        header {
+            background: #ffffff;
+            padding: 20px 0;
+            border-bottom: 3px solid #00a896;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        header .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: #333;
+        }
+
+        header .logo img {
+            width: 80px;
+            vertical-align: middle;
+        }
+
+        header h1 {
+            display: inline-block;
+            margin: 0 0 0 15px;
+            font-size: 24px;
+        }
+
+        nav ul {
+            padding: 0;
+            list-style: none;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-left: 25px;
+        }
+
+        nav a {
+            color: #00a896;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #02c39a;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #333;
+            color: white;
+            margin-top: 40px;
+        }
+
+        .content {
+            padding: 40px 20px;
+        }
+
+        .content h2 {
+            color: #00a896;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+        }
+
+        .team-section {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            /* Allows content to wrap on small screens */
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        .team-section .team-info {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .team-section img {
+            flex: 1;
+            max-width: 400px;
+            min-width: 280px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpeg" alt="BioNova Company Logo">
+                <h1>BioNova Engineering</h1>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container content">
+        <section id="intro">
+            <h2>We build more than products, we build possibilities.</h2>
+        </section>
+
+        <section id="mission">
+            <h3>Our Mission</h3>
+            <p>🧬 To engineer life-saving innovations at the intersection of biology and technology—advancing human
+                health, empowering clinicians, and transforming patient outcomes through precision, compassion, and
+                relentless scientific pursuit.</p>
+        </section>
+
+        <section id="team">
+            <h3>Our Benevolent Team</h3>
+            <div class="team-section">
+                <div class="team-info">
+                    <p>The driving force behind our innovation.</p>
+                    <ul>
+                        <li>Dr. Michelle Nyasha Mungwiro - CEO & Biomedical Engineer</li>
+                        <li>Eng. Valerie Zariro - Biomedical Engineer</li>
+                    </ul>
+                </div>
+                <img src="images/teamwork.jpeg" alt="The Founders of BioNova">
+            </div>
+        </section>
+
+        <section id="aim">
+            <h3>Our Aim</h3>
+            <p>To innovate and deliver accessible, high-impact biomedical technologies that enhance patient care,
+                empower clinicians, and bridge the gap between cutting-edge research and real-world healthcare
+                solutions.</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 BioNova Engineering. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

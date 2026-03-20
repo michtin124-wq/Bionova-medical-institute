@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioNova Engineering - Innovations in Health</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        header {
+            background: #ffffff;
+            padding: 20px 0;
+            border-bottom: 3px solid #00a896;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        header .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        header .logo img {
+            width: 80px;
+            vertical-align: middle;
+        }
+
+        header h1 {
+            display: inline-block;
+            margin: 0 0 0 15px;
+            font-size: 24px;
+        }
+
+        nav ul {
+            padding: 0;
+            list-style: none;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-left: 25px;
+        }
+
+        nav a {
+            color: #00a896;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #02c39a;
+        }
+
+        .hero {
+            background: url('images/team.jpeg') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+            text-shadow: 2px 2px 4px #000;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        section {
+            padding: 40px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .features-grid {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            flex-wrap: wrap;
+            /* Allows items to wrap on smaller screens */
+        }
+
+        .feature {
+            width: 30%;
+            min-width: 250px;
+            /* Ensures content doesn't get too squished */
+            padding: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #333;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpeg" alt="BioNova Company Logo">
+                <h1>BioNova Engineering</h1>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="container">
+            <h2>Welcome to BioNova</h2>
+            <p>A biomedical engineering start-up focused on initiative health</p>
+        </div>
+    </div>
+
+    <section id="features">
+        <div class="container">
+            <h2 style="text-align: center;">Why Choose Us?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <h3>Advanced Prosthetics</h3>
+                    <p>Cutting-edge prosthetics and wearable technology designed for life.</p>
+                </div>
+                <div class="feature">
+                    <h3>AI-Powered Diagnostics</h3>
+                    <p>Leveraging artificial intelligence for faster, more accurate diagnostics.</p>
+                </div>
+                <div class="feature">
+                    <h3>Collaborative Research</h3>
+                    <p>Partnering with leading hospitals to bridge the gap between lab and clinic.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 BioNova Engineering. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
